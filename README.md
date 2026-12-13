@@ -310,3 +310,27 @@ line.
 | `async_backend` | `?enum { auto, epoll, io_uring, kqueue }` | Configures the low-level API to use for async IO, eventing, etc. null: ghostty's default, `auto`. |
 | `auto_update` | `?enum { off, check, download }` | Control the auto-update functionality of Ghostty. null: ghostty's default. |
 | `auto_update_channel` | `?enum { stable, tip }` | The release channel to use for auto-updates. null: ghostty's default. |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
